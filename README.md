@@ -134,6 +134,7 @@
 | ☆ | 很多大学 | 考研 | 计算机考研和软件工程考研专业的各个学校考研真题 <br> https://github.com/csseky/cskaoyan <br> 计算机408专业课分学科整理 <br> https://github.com/mmdapl/408CSFamily <br> https://mmdapl.github.io/408CSFamily/ <br> CSPostgraduate 计算机考研 408 专业课资料及真题资源 <br> https://github.com/CodePanda66/CSPostgraduate-408 <br> 备考2021年研究生-408 <br> https://github.com/hao14293/2021-Postgraduate-408 |
 | ☆ | 国外高校 | 美国著名大学 | 计算机科学课程列表 <br> https://github.com/prakhar1989/awesome-courses |
 | ☆ | ☆☆☆☆☆ | 各种学习资源 | 精选夸克网盘资源 <br> https://docs.qq.com/sheet/DRnVKY3hNQ0ttc1pp?tab=BB08JA |  
+| ☆ | ☆☆☆☆☆ | 学习与创作资料 | 资料星球：中文学习与创作资料目录，可按分类和关键词浏览，通过夸克网盘领取 <br> https://resources.packscena.com/ |
 | ☆ | ☆☆☆☆☆ | 视频课程收集 | 最全公开课知识库 <br> https://docs.qq.com/sheet/DRU5MWHZCTHFGQnhM?tab=qb1sze |
 | ☆ | 山河大学 | 全国首个大学生虚拟自办大学 | 课程收集 <br> https://docs.qq.com/sheet/DS0lnRmdiZEp3WmtI?tab=BB08J2 |
 | ☆ | ☆☆☆☆☆ | 图欧资源导航站 | ⛵超3千TB全网资源导航（长期更新） <br> https://docs.qq.com/sheet/DS2llalZuVExpcVVa?tab=i8j5u9 |
